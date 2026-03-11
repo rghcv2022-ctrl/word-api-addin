@@ -1,0 +1,9 @@
+{
+  "name": "word-api-addin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A local Microsoft Word add-in for OpenAI-compatible APIs.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
